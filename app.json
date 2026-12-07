@@ -38,6 +38,13 @@
         "android.permission.REQUEST_INSTALL_PACKAGES"
       ]
     },
-    "plugins": ["expo-status-bar"]
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3af30e49-1e24-4f8b-a472-c4cb17dabe63"
+      }
+    }
   }
 }
