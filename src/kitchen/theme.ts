@@ -1,0 +1,16 @@
+export const kitchen = {
+  yellow: "#FDDD04",
+  ink: "#111111",
+  cream: "#FFF6D2",
+  plate: "#FFFDF8",
+  well: "#F3EBD4",
+  bowl: "#FFF8EC",
+  broth: "#E25B2A",
+  brothLight: "#F4A06A",
+  rice: "#FFF6E4",
+  grain: "#E4D2A4",
+  leaf: "#1F7A3A",
+  leafDeep: "#14532D",
+  crust: "#C4842F",
+  crumb: "#F6D7A2",
+};
