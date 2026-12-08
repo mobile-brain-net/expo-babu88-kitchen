@@ -56,6 +56,14 @@ export function PlateScreen({ navigation }: Props) {
         >
           <Text style={styles.buttonText}>Cross off the last</Text>
         </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Open the card"
+          onPress={() => navigation.navigate("KitchenPage")}
+          style={({ pressed }) => [styles.pageButton, pressed && styles.pressed]}
+        >
+          <Text style={styles.pageText}>Open the card</Text>
+        </Pressable>
       </View>
     </View>
   );
@@ -132,6 +140,20 @@ const styles = StyleSheet.create({
   },
   buttonText: {
     color: kitchen.yellow,
+    fontSize: 18,
+    fontWeight: "700",
+  },
+  pageButton: {
+    backgroundColor: kitchen.cream,
+    borderRadius: 16,
+    minHeight: 56,
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 2,
+    borderColor: kitchen.ink,
+  },
+  pageText: {
+    color: kitchen.ink,
     fontSize: 18,
     fontWeight: "700",
   },

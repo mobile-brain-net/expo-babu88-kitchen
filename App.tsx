@@ -6,6 +6,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { DishListScreen } from "./src/kitchen/DishListScreen";
+import { KitchenPageScreen } from "./src/kitchen/KitchenPageScreen";
 import { PlateScreen } from "./src/kitchen/PlateScreen";
 import type { KitchenRoutes } from "./src/kitchen/routes";
 import { kitchen } from "./src/kitchen/theme";
@@ -42,6 +43,7 @@ export default function App() {
           >
             <Stack.Screen name="Plate" component={PlateScreen} options={{ headerShown: false }} />
             <Stack.Screen name="Dishes" component={DishListScreen} options={{ title: "Dishes" }} />
+            <Stack.Screen name="KitchenPage" component={KitchenPageScreen} options={{ title: "The card" }} />
           </Stack.Navigator>
         </NavigationContainer>
       </SafeAreaProvider>
